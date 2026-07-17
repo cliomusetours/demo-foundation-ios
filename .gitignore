@@ -1,0 +1,23 @@
+# Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+
+# Build artifacts
+.build/
+dist/
+DerivedData/
+
+# SPM
+.swiftpm/xcode/
+**/Package.resolved
+
+# Scripts
+*.bak
+*.bak2
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
